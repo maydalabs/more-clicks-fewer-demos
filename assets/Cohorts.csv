@@ -1,0 +1,5 @@
+account,synthetic,start_utc,end_utc,attribution_window_days,channel,ad_clicks,unique_demo_requests,requests_per_100_clicks
+Fieldnote,yes,2026-11-02,2026-11-08,7,Paid search,1000,50,5.0
+Fieldnote,yes,2026-11-02,2026-11-08,7,Paid social,1000,10,1.0
+Fieldnote,yes,2026-11-09,2026-11-15,7,Paid search,600,30,5.0
+Fieldnote,yes,2026-11-09,2026-11-15,7,Paid social,2000,20,1.0
